@@ -27,3 +27,4 @@ The required behavior is:
  Program Behavior
 - The servo motors sweep from 0° to 180° and back repeatedly for 2 seconds.
 - After the timer ends, all motors move to 90° and remain there.
+ https://www.tinkercad.com/things/9yWVi32eyXW-frantic-bruticus-jaiks
